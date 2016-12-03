@@ -1,6 +1,6 @@
 After building the SDK from source, link to the resulting static library **GameAnalytics.lib** (Windows) or **GameAnalytics.a** (Mac) inside your own project where you want to use SDK.
 
-For Mac OS X and Windows 32-bit and 64-bit you also need to link to the following dependencies:
+For Mac OS X and Windows 32-bit and 64-bit you also need to link to the following dependencies:<br>
 **Windows 32-bit**:
 - VC120:
   - source/dependencies/boost/boost_1_60_0/stage/win32/lib/libboost_filesystem-vc120-mt-1_60.lib
