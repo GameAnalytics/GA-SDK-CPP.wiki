@@ -2,7 +2,7 @@ Sessions are the concept of a user spending focused time in your game - from gam
 
 On UWP a new session will start once the game is launched (or when the app is "resuming"). A session will end once the game is suspended.
 
-On Windows and Mac `GameAnalytics.OnStop()` should be called manually before quiting the game to create an end session event.
+On Windows and Mac `gameanalytics::GameAnalytics.onStop()` should be called manually before quiting the game to create an end session event.
 
 **Session start**
  1. Generate new session.
