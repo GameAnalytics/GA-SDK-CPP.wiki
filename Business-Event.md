@@ -11,8 +11,8 @@ itemId           | string  | Specific item bought. | 1000GoldPack
 cartType         | string  | The game location of the purchase.<br>Max 10 unique values.| EndOfLevel
 
 <br>
-``` c#
- GameAnalytics.AddBusinessEvent("[currency]", [amount], "[itemType]", "[itemId]", "[cartType]");
+``` c++
+ gameanalytics::GameAnalytics.addBusinessEvent("[currency]", [amount], "[itemType]", "[itemId]", "[cartType]");
 ```  
 
 <br>
