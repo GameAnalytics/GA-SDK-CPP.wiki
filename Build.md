@@ -21,3 +21,6 @@ Or you can run the actual build script directly found at **build/jenkins/main.py
 If you developing the SDK, you can use the generated project files to work with.
 
 They are located under **build/jenkins/build/[target]** after calling the **build.sh** or **build.bat**.
+
+<br><br>
+[**NEXT &nbsp;→**](Using the SDK)
