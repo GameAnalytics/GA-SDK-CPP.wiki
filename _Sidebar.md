@@ -1,7 +1,8 @@
 [Home](Home)  
 SETUP
 ----------------------------------
-- [Installation](Installation)
+- [Build](Build)
+- [Link](Link)
 
 INITIALIZE SDK
 ----------------------------------
