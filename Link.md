@@ -37,4 +37,4 @@ For Mac OS X and Windows 32-bit and 64-bit you also need to link to the followin
 - source/dependencies/openssl/1.0.2h/libs/osx/libssl.a
 
 <br><br>
-[**NEXT &nbsp;→**](Using the SDK)
+[**NEXT &nbsp;→**](Include header)
