@@ -12,9 +12,9 @@ To start a build for all supported targets simply call
 
 **Mac: ./build.sh**
 
-**Windows: build.bat**
+**Windows: build.bat** (must be run as administrator when building for Tizen)
 
-Or you can run the actual build script directly found at **build/jenkins/main.py** or call **build/jenkins/main.py -h** to display the usage of the script.
+Or call **build.bat -h** or **./build.sh -h** to display the usage of the script.
 
 ###How to develop
 
