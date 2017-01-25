@@ -1,6 +1,6 @@
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) GA-SDK-CPP
 ==================================
-Documentation for the GameAnalytics SDK for C++ **Mac OS X**, **UWP** and **Windows 32-bit and 64-bit**.
+Documentation for the GameAnalytics SDK for C++ **Tizen**, **Mac OS X**, **UWP** and **Windows 32-bit and 64-bit**.
 
 >:bulb:  
 > Do you have your game registered at the GameAnalytics website?  
