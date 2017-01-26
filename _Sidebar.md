@@ -4,6 +4,7 @@ SETUP
 - [Build](Build)
 - [Link](Link)
 - [Include header](Include header)
+- [Configure Tizen IDE](Configure Tizen IDE)
 
 INITIALIZE SDK
 ----------------------------------
