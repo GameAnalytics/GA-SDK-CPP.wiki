@@ -22,4 +22,4 @@ Remember to import the GameAnalytics package whenever you need to call the SDK.
 ```
 
 <br><br>
-[**NEXT &nbsp;→**](Configuration)
+[**NEXT &nbsp;→**](Configure Tizen IDE)
