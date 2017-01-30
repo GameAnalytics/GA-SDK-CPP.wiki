@@ -41,5 +41,11 @@ Troubleshooting example.
 
 ```
 
+Log file save location
+----------------------
+The log files are saved here unless you have overwritten the location using `GameAnalytics::configureWritablePath(const std::string& writablePath)`:
+- **Windows**: `std::getenv("LOCALAPPDATA")\GameAnalytics`
+- **Mac OSX**: `std::getenv("HOME")/GameAnalytics`
+
 <br><br>
 [**NEXT &nbsp;→**](Verify Implementation)
