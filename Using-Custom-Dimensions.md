@@ -20,7 +20,7 @@ gameanalytics::GameAnalytics::setCustomDimension03(""); // reset custom dimensio
 
 Field            | Type    | Description | Example
 :---------------- | :------- | :------------- | :-----------
-customDimension  | string  | One of the available dimension values set in the [configuration phase](Configuration). Will persist cross session. Set to nil to reset. | ninja
+customDimension  | string  | One of the available dimension values set in the [configuration phase](Configuration). Will persist cross session. Set to empty string to reset. | ninja
 
 <br>
 > :information_source: <br>
