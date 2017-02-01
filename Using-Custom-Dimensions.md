@@ -4,16 +4,18 @@ GameAnalytics support the use of 3 custom dimensions.
 * Custom02
 * Custom03
 
-During the game it is possible to set the **active** value for each custom dimension dynamically. Once a dimension is set it will be **persisted** across sessions/game-start and automatically be added to these event categories.
+During the game it is possible to set the **active** value for each custom dimension dynamically. Once a dimension is set it will be **persisted** across sessions/game-start and automatically be added to these event categories. 
 * Business
 * Resource
 * Progression
 
-Setting each custom dimension.
+Setting each custom dimension. To reset any of the current custom dimensions just set it to empty string.
 ``` c++
 gameanalytics::GameAnalytics::setCustomDimension01("ninja");
 gameanalytics::GameAnalytics::setCustomDimension02("dolphin");
 gameanalytics::GameAnalytics::setCustomDimension03("horde");
+
+gameanalytics::GameAnalytics::setCustomDimension03(""); // reset custom dimension 3
 ```
 
 Field            | Type    | Description | Example
