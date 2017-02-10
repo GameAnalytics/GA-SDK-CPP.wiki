@@ -59,6 +59,8 @@ void OnStart()
         list.push_back("alliance");
         gameanalytics::GameAnalytics::configureAvailableCustomDimensions03(list);
     }
+
+    gameanalytics::GameAnalytics::configureWritablePath("[path_to_save_log_files_at]");
     
     gameanalytics::GameAnalytics::initialize("[game key]", "[secret key]");
 
