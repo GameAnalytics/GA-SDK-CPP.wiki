@@ -72,12 +72,5 @@ For certain types it is required to define a whitelist containing possible uniqu
 >:information_source:  
 > Each **resource currency** string should only contain [A-Za-z] characters.  
 
-####Logging
-To enable writing log messages to a file please call the following function before initializing the SDK:
-
-``` c++
-gameanalytics::GameAnalytics::configureWritablePath("[path_to_save_log_files_at]");
-```
-
 <br><br>
 [**NEXT &nbsp;→**](Initializing)
