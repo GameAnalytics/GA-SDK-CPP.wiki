@@ -26,6 +26,8 @@ For Mac OS X and Windows 32-bit and 64-bit you also need to link to the followin
 - source/dependencies/openssl/1.0.2h/libs/osx/libcrypto.a
 - source/dependencies/openssl/1.0.2h/libs/osx/libssl.a
 - framework CoreFoundation
+- framework Foundation
+- framework CoreServices
 
 <br><br>
 [**NEXT &nbsp;→**](Include header)
