@@ -47,5 +47,6 @@ The log files are saved here unless you have overwritten the location using `Gam
 - **Windows**: `std::getenv("LOCALAPPDATA")\GameAnalytics`
 - **Mac OSX**: `std::getenv("HOME")/GameAnalytics`
 
-<br><br>
-[**NEXT &nbsp;→**](Verify Implementation)
+&nbsp;
+
+[**NEXT &nbsp;→**](Verify-Implementation)
