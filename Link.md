@@ -1,6 +1,6 @@
 After building the SDK from source, link to the resulting static library **GameAnalytics.lib** (Windows) or **GameAnalytics.a** (Mac) inside your own project where you want to use SDK.
 
-For Mac OS X and Windows 32-bit and 64-bit you also need to link to the following dependencies:<br>
+For Mac OS X and Windows 32-bit and 64-bit you also need to link to the following dependencies:   
 **Windows 32-bit**:
 - VC120:
   - source/dependencies/curl/lib/win32/vc120_x86_release/libcurl.lib
@@ -29,5 +29,6 @@ For Mac OS X and Windows 32-bit and 64-bit you also need to link to the followin
 - framework Foundation
 - framework CoreServices
 
-<br><br>
-[**NEXT &nbsp;→**](Include header)
+&nbsp;
+
+[**NEXT &nbsp;→**](Include-header)
