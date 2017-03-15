@@ -1,4 +1,4 @@
-###Dependencies
+### Dependencies
 * python 2.7 or higher (not working for python 3)
   * **Windows:** Go [here](https://www.python.org/downloads/) to download and install Python
   * **Mac:** Should come with Python out of the box or else run *'brew install python'*
@@ -6,7 +6,7 @@
 * **Mac:** XCode
 * **Windows:** Visual Studio
 
-###How to build
+### How to build
 
 To start a build for all supported targets simply call
 
@@ -16,11 +16,12 @@ To start a build for all supported targets simply call
 
 Or call **build.bat -h** or **./build.sh -h** to display the usage of the script.
 
-###How to develop
+### How to develop
 
 If you developing the SDK, you can use the generated project files to work with.
 
 They are located under **build/jenkins/build/[target]** after calling the **build.sh** or **build.bat**.
 
-<br><br>
+&nbsp;
+
 [**NEXT &nbsp;→**](Link)
