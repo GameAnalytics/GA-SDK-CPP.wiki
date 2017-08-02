@@ -39,19 +39,19 @@ For certain types it is required to define a whitelist containing possible uniqu
     std::vector<std::string> list;
     list.push_back("gems");
     list.push_back("gold");
-    gameanalytics::cocos2d::GameAnalytics::configureAvailableResourceCurrencies(list);
+    gameanalytics::GameAnalytics::configureAvailableResourceCurrencies(list);
 }
 {
     std::vector<std::string> list;
     list.push_back("boost");
     list.push_back("lives");
-    gameanalytics::cocos2d::GameAnalytics::configureAvailableResourceItemTypes(list);
+    gameanalytics::GameAnalytics::configureAvailableResourceItemTypes(list);
 }
 {
     std::vector<std::string> list;
     list.push_back("ninja");
     list.push_back("samurai");
-    gameanalytics::cocos2d::GameAnalytics::configureAvailableCustomDimensions01(list);
+    gameanalytics::GameAnalytics::configureAvailableCustomDimensions01(list);
 }
 {
     std::vector<std::string> list;
