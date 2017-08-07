@@ -29,6 +29,11 @@ For Mac OS X and Windows 32-bit and 64-bit you also need to link to the followin
 - framework Foundation
 - framework CoreServices
 
+**Linux**:
+- source/dependencies/curl/lib/<linux_x64|linux_x86>/libcurl.a
+- source/dependencies/openssl/1.0.2h/libs/<linux_x64|linux_x86>/libcrypto.a
+- source/dependencies/openssl/1.0.2h/libs/<linux_x64|linux_x86>/libssl.a
+
 &nbsp;
 
 [**NEXT &nbsp;→**](Include-header)
