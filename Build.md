@@ -10,7 +10,7 @@
 
 To start a build for all supported targets simply call
 
-**Mac: ./build.sh**
+**Mac/Linux: ./build.sh**
 
 **Windows: build.bat** (must be run as administrator when building for Tizen)
 
