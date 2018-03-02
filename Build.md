@@ -16,6 +16,8 @@ To start a build for all supported targets simply call
 
 Or call **build.bat -h** or **./build.sh -h** to display the usage of the script.
 
+To build just a specific target call command with argument **-t <TARGET>** (available targets can be shown calling with **-h** argument).
+
 ### How to develop
 
 If you developing the SDK, you can use the generated project files to work with.
